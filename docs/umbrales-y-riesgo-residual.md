@@ -35,6 +35,15 @@
 |---|--------|--------------------------|-----------------------------|-----------------------|-------|----------|
 | 1 | Pyrthon 3.9 no recibe actualizaciones | Se verifica por medio del analisis de la semana 2 | Se va a eliminar en la semana 3 | Se elimina en la semana 3 | Dilan | *** |
 
+| Herramienta | Regla | Sev. | Ubicación | Título |
+|---|---|---|---|---|
+| gitleaks | `cenfopay-password-variable-entorno` | CRITICA | `despliegue/credenciales-qa.env:3 @800f59f3` | Contraseña asignada en un .env, Dockerfile (ENV) o archivo de despliegue |
+| gitleaks | `cenfopay-token-integracion` | CRITICA | `despliegue/credenciales-qa.env:2 @800f59f3` | Token de integración de CenfoPay (formato cfp_<entorno>_<valor>) |
+| gitleaks | `cenfopay-token-integracion` | CRITICA | `app/cenfopay/config.py:13 @f440886f` | Token de integración de CenfoPay (formato cfp_<entorno>_<valor>) |
+| gitleaks | `cenfopay-flask-secret-key` | CRITICA | `app/cenfopay/config.py:10 @f440886f` | SECRET_KEY de Flask embebida en código, Dockerfile o configuración |
+| gitleaks | `cenfopay-password-variable-entorno` | CRITICA | `app/Dockerfile:22 @f440886f` | Contraseña asignada en un .env, Dockerfile (ENV) o archivo de despliegue |
+| gitleaks | `cenfopay-flask-secret-key` | CRITICA | `app/Dockerfile:23 @f440886f` | SECRET_KEY de Flask embebida en código, Dockerfile o configuración |
+
 ## 5. Excepciones aprobadas
 | Herramienta | ID | Justificación | Responsable | Vence |
 |-------------|----|---------------|-------------|-------|
