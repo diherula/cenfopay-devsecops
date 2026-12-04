@@ -1,7 +1,7 @@
 # Informe final del proyecto · Pipeline DevSecOps de CenfoPay
 
-**Estudiante(s):** ______  ·  **Curso:** CIB-665 Automatización y DevSecOps  ·  **Profesor:** Carlos Cantero Granados
-**Repositorio:** https://github.com/______/______  ·  **Fecha:** ______
+**Estudiante(s):** Dilan Hernandez Ulate ·  **Curso:** CIB-665 Automatización y DevSecOps  ·  **Profesor:** Carlos Cantero Granados
+**Repositorio:** https://github.com/diherula/cenfopay-devsecops  ·  **Fecha:** 03/12/2026
 
 ## 1. Resumen ejecutivo (media página)
 Qué se construyó, cuántos hallazgos había al inicio, cuántos quedan y qué riesgo residual se acepta.
